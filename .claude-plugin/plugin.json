@@ -1,0 +1,6 @@
+{
+  "name": "firstmate-tasks",
+  "version": "0.1.0",
+  "description": "Right-hand panel with the firstmate backlog, grouped by section, live-updating, shown only in the firstmate home",
+  "types": "./types/index.d.ts"
+}
